@@ -5,7 +5,7 @@ import json
 url = 'https://www.sec.gov/files/company_tickers.json'
 headers = { 'User-Agent': 'vmanay708@gmail.com' }
 
-filepath = Path('data/company_tickers.json')
+filepath = Path(__file__).parent / 'data' / 'company_tickers.json'
 
 
 def get_company_tickers(url: str = url, headers: dict = headers, filepath: Path = filepath, repopulate: bool = False):
