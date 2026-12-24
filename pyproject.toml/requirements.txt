@@ -1,6 +1,0 @@
-yfinance 
-pandas 
-pyyaml 
-pytest 
-apscheduler 
-requests
