@@ -1,0 +1,12 @@
+yfinance 
+pandas 
+pyyaml 
+pytest 
+apscheduler 
+requests
+langchain
+langchain_chroma
+langchain_openai
+langchain_text_splitters
+langchain_community
+dotenv
