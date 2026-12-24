@@ -1,19 +1,6 @@
-# CPU-only PyTorch wheels (much smaller than the default CUDA build)
---extra-index-url https://download.pytorch.org/whl/cpu
-
-yfinance
-pandas
-numpy             # imported directly in src/imports.py
-pyyaml
-pytest
-apscheduler
+yfinance 
+pandas 
+pyyaml 
+pytest 
+apscheduler 
 requests
-
-# RAG pipeline (rag/)
-beautifulsoup4    # HTML -> text for SEC filings, summary cleanup
-lxml              # fast HTML parser used by bs4
-feedparser        # Yahoo Finance / Google News RSS
-trafilatura       # article main-text extraction
-chromadb          # local vector store (+ ONNX MiniLM embeddings)
-transformers      # FinBERT sentiment model
-torch             # backend for transformers (CPU build via the index above)
